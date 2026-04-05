@@ -1,0 +1,44 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --color-bg: #f5f6fa;
+  --color-text: #0e1715;
+}
+
+.dark {
+  color-scheme: dark;
+  --color-bg: #111113;
+  --color-text: #ffffff;
+}
+
+body {
+  @apply min-h-screen antialiased transition-colors duration-300;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: "Manrope", ui-sans-serif, system-ui;
+}
+
+#root {
+  @apply min-h-screen;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 0, 0, 0.12) transparent;
+}
+
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Micro-utilities */
+.bg-coral\/8  { background-color: rgb(255 107 74 / 0.08); }
+.bg-white\/3  { background-color: rgb(255 255 255 / 0.03); }
+.bg-white\/8  { background-color: rgb(255 255 255 / 0.08); }
+.dark .dark\:hover\:bg-white\/8:hover { background-color: rgb(255 255 255 / 0.08); }
